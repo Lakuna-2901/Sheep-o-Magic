@@ -24,7 +24,7 @@ public class SheepOMagic extends JavaPlugin {
 
 		List<DyeColor> colorList = new ArrayList<DyeColor>();
 		for (String color : getConfig().getStringList("colors"))
-			if (org.bukkit.craftbukkit.libs.org.apache.commons.lang3.EnumUtils.isValidEnum(DyeColor.class, color.toUpperCase()))
+			if (org.apache.commons.lang3.EnumUtils.isValidEnum(DyeColor.class, color.toUpperCase()))
 				colorList.add(DyeColor.valueOf(color.toUpperCase()));
 
 		if (colorList.isEmpty()) {

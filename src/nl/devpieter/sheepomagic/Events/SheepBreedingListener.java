@@ -45,7 +45,7 @@ public class SheepBreedingListener implements Listener {
 			sheep.setColor(colorList.get(new Random().nextInt(colorList.size())));
 
 		if (config.getBoolean("breeding.spawn_firework")) {
-			Firework firework = (Firework) sheep.getWorld().spawnEntity(sheep.getLocation().add(0, 1, 0), EntityType.FIREWORK);
+			Firework firework = (Firework) sheep.getWorld().spawnEntity(sheep.getLocation().add(0, 1, 0), EntityType.FIREWORK_ROCKET);
 			FireworkMeta fireworkMeta = firework.getFireworkMeta();
 
 			fireworkMeta.setPower(1);
