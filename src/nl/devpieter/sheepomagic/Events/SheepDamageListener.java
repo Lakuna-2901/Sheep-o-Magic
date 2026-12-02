@@ -33,13 +33,14 @@ public class SheepDamageListener implements Listener {
 		if (config.getBoolean("damage.change_color"))
 			sheep.setColor(colorList.get(new Random().nextInt(colorList.size())));
 
-		DustOptions dustOptions = new DustOptions(sheep.getColor().getColor(), 1.0F);
+		if (config.getBoolean("damage.spawn_particles")) {
+			DustOptions dustOptions = new DustOptions(sheep.getColor().getColor(), 1.0F);
 
-		if (config.getBoolean("damage.spawn_particles"))
 			if (sheep.isAdult())
 				sheep.getWorld().spawnParticle(Particle.DUST, sheep.getLocation().add(0, 1, 0), 50, 0.4, 0.4, 0.4, dustOptions);
 			else
 				sheep.getWorld().spawnParticle(Particle.DUST, sheep.getLocation().add(0, 0.5, 0), 50, 0.2, 0.2, 0.2, dustOptions);
+		}
 
 		if (config.getBoolean("damage.make_baby"))
 			sheep.setBaby();

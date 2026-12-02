@@ -25,8 +25,8 @@ public class SheepRegrowWoolListener implements Listener {
 		if (config.getBoolean("regrow_wool.always_make_adult"))
 			sheep.setAdult();
 
-		if (config.getBoolean("regrow_wool.give_regeneration.use"))
-			sheep.addPotionEffect(new PotionEffect(PotionEffectType.REGENERATION, config.getInt("regrow_wool.give_regeneration.give") * 20, config.getInt("regrow_wool.give_regeneration.amplifier") + 1));
+		if (config.getBoolean("regrow_wool.give_regeneration.give"))
+			sheep.addPotionEffect(new PotionEffect(PotionEffectType.REGENERATION, config.getInt("regrow_wool.give_regeneration.time") * 20, config.getInt("regrow_wool.give_regeneration.amplifier") + 1));
 
 		if (config.getBoolean("regrow_wool.spawn_particles"))
 			sheep.getWorld().spawnParticle(Particle.HEART, sheep.getLocation().add(0, 1, 0), 10, 0.3, 0.5, 0.3);

@@ -46,7 +46,7 @@ breeding:
 
 # Checked when the sheep ate grass (grown its wool).
 #   always_make_adult > Always makes the sheep an adult when it ate grass.
-#   give_regeneration > Gives the sheep regeneration 3 for 5 seconds.
+#   give_regeneration > Gives the sheep a regeneration effect (duration: time seconds, strength: amplifier).
 #   spawn_particles > Spawns heart particles.
 regrow_wool:
   always_make_adult: true

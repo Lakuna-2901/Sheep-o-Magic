@@ -21,5 +21,5 @@ Sheep o' Magic is a fun [spigot](https://www.spigotmc.org/) plugin  that makes s
 # Tested Versions
 
 <p align="center"> 
-<img src="https://img.shields.io/static/v1?label=Minecraft&message=1.17.x&color=success" alt="Minecraft"/>
+<img src="https://img.shields.io/static/v1?label=Minecraft&message=1.21.x&color=success" alt="Minecraft"/>
 </p>
